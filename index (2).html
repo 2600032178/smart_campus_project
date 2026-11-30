@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Campus Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><span aria-hidden="true">🎓</span> KL Smart Campus</div>
+  <nav aria-label="Main"><ul>
+    <li><a href="#home" aria-current="page">Home</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#clubs">Clubs</a></li>
+    <li><a href="#services">Services</a></li>
+  </ul></nav>
+  <button id="themeToggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">🌙 Dark</button>
+</header>
+
+<main id="home">
+  <h1>Campus Dashboard</h1>
+  <div class="grid">
+    <div class="card-wrap" style="--i:0" id="events"><section class="card" style="--i:0">
+      <h2>📅 Campus Events</h2>
+      <ul class="list">
+        <li class="item"><div>Hackathon 2026<small>Dec 5 · Main Auditorium</small></div><button class="rsvp" type="button" aria-pressed="false">RSVP</button></li>
+        <li class="item"><div>Cultural Fest<small>Dec 12 · Open Grounds</small></div><button class="rsvp" type="button" aria-pressed="false">RSVP</button></li>
+        <li class="item"><div>Guest Lecture: AI<small>Dec 15 · Block C</small></div><button class="rsvp" type="button" aria-pressed="false">RSVP</button></li>
+      </ul>
+    </section></div>
+
+    <div class="card-wrap" id="clubs"><section class="card" style="--i:1">
+      <h2>👥 Student Clubs</h2>
+      <ul class="list">
+        <li class="item"><div>Coding Club<small>120 members</small></div><button class="join" type="button" aria-pressed="false">Join</button></li>
+        <li class="item"><div>Robotics Club<small>64 members</small></div><button class="join" type="button" aria-pressed="false">Join</button></li>
+        <li class="item"><div>Photography<small>88 members</small></div><button class="join" type="button" aria-pressed="false">Join</button></li>
+      </ul>
+    </section></div>
+
+    <div class="card-wrap"><section class="card" style="--i:2">
+      <h2>📢 Announcements</h2>
+      <ul class="list">
+        <li class="item"><div>Exam timetable released <span class="badge urgent">Urgent</span><small>Posted today</small></div><label class="pin"><input type="checkbox"> Pin</label></li>
+        <li class="item"><div>Library hours extended<small>Posted 2 days ago</small></div><label class="pin"><input type="checkbox"> Pin</label></li>
+        <li class="item"><div>Hostel fee reminder<small>Posted last week</small></div><label class="pin"><input type="checkbox"> Pin</label></li>
+      </ul>
+    </section></div>
+
+    <div class="card-wrap" id="services"><section class="card" style="--i:3">
+      <h2>🛠️ Campus Services</h2>
+      <p class="links">
+        <a href="#services">Library</a><a href="#services">Transport</a><a href="#services">Cafeteria</a>
+        <a href="#services">Health Centre</a><a href="#services">IT Helpdesk</a><a href="#services">Placement Cell</a>
+      </p>
+      <p><span class="badge">All systems operational</span></p>
+    </section></div>
+  </div>
+</main>
+<footer>Smart Campus Dashboard · Lab Experiment 4</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
