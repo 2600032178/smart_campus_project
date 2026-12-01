@@ -47,7 +47,7 @@ h1{margin:0 0 var(--space-3);font-size:1.5rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--space-3)}
 .card-wrap{container-type:inline-size;container-name:card}   /* container for @container */
 .card{height:100%;padding:var(--space-3);background:var(--card-bg);border:1px solid var(--border-color);border-radius:var(--radius);box-shadow:var(--shadow-sm);
-  animation:rise .6s ease backward;animation-delay:calc(var(--i,0)*90ms)}
+  animation:rise .6s ease backwards;animation-delay:calc(var(--i,0)*90ms)}
 .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:var(--primary-color)}
 .card h2{display:flex;align-items:center;gap:var(--space-1);margin:0 0 var(--space-2);font-size:1.15rem}
 .list{display:grid;gap:var(--space-1);padding:0;margin:0;list-style:none}
